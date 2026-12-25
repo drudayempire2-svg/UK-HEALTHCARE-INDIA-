@@ -56,3 +56,46 @@ a:focus-visible, button:focus-visible { outline:3px solid #d8bd8d; outline-offse
   html { scroll-behavior:auto; }
   *, *::before, *::after { animation-duration:.01ms !important; transition-duration:.01ms !important; }
 }
+
+
+/* Detailed healthcare specialization sections */
+.specializations-section { background:#f7f8f8; }
+.specialty-heading { margin-bottom:42px; }
+.specialty-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:24px; align-items:stretch; }
+.specialty-card { position:relative; display:flex; flex-direction:column; background:#fff; border:1px solid #e8ecee; border-radius:5px; overflow:hidden; box-shadow:0 12px 35px rgba(16,36,58,.055); min-width:0; }
+.specialty-card > img { display:block; width:100%; height:260px; object-fit:cover; background:#e9eef0; }
+.specialty-copy { padding:28px 30px 30px; display:flex; flex-direction:column; align-items:flex-start; flex:1; }
+.specialty-number { color:#a77d43; font-size:10px; font-weight:700; letter-spacing:.16em; }
+.specialty-copy h3 { color:#10243a; font-family:'Playfair Display',serif; font-size:27px; line-height:1.2; margin:12px 0; }
+.specialty-copy p { color:#596773; font-size:13px; line-height:1.8; margin:0 0 14px; }
+.specialty-copy h4 { color:#263c50; font-size:12px; letter-spacing:.03em; margin:12px 0 5px; }
+.specialty-copy ul { margin:0 0 12px; padding-left:19px; color:#596773; font-size:12px; line-height:1.85; }
+.specialty-copy li { padding-left:3px; margin:2px 0; }
+.specialty-copy .specialty-mode { border-top:1px solid #edf0f1; padding-top:13px; margin-top:auto; width:100%; }
+.specialty-copy .under-link { margin-top:8px; font-size:12px; }
+.photo-note { color:#87929a; font-size:9px; letter-spacing:.03em; padding:0 30px 18px; }
+.specialty-disclaimer { color:#697781; font-size:11px; line-height:1.8; max-width:1000px; margin:28px auto 0; text-align:center; }
+@media(max-width:900px) {
+  .specialty-grid { gap:16px; }
+  .specialty-card > img { height:220px; }
+  .specialty-copy { padding:24px 22px 25px; }
+  .photo-note { padding-left:22px; }
+}
+@media(max-width:650px) {
+  .specialty-grid { grid-template-columns:1fr; gap:18px; }
+  .specialty-card > img { height:230px; }
+  .specialty-copy { padding:22px 20px 24px; }
+  .specialty-copy h3 { font-size:24px; }
+  .specialty-copy p { font-size:12px; }
+  .specialty-copy ul { font-size:11px; }
+  .photo-note { padding-left:20px; }
+}
+@media(min-width:1600px) {
+  .specialty-grid { gap:30px; }
+  .specialty-card > img { height:330px; }
+  .specialty-copy { padding:36px 38px; }
+  .specialty-copy h3 { font-size:32px; }
+  .specialty-copy p { font-size:15px; }
+  .specialty-copy ul { font-size:14px; }
+  .photo-note { padding-left:38px; }
+}
